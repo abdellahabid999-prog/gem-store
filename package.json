@@ -1,0 +1,15 @@
+
+{
+  "name": "gem-store",
+  "version": "1.0.0",
+  "description": "Gem Store Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "discord.js": "^14.16.3"
+  }
+}
